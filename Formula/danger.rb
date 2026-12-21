@@ -1,26 +1,26 @@
 class Danger < Formula
   desc "Model-check concurrent programs and compile them to native code"
   homepage "https://github.com/JackDanger/danger"
-  version "0.1.12"
+  version "0.1.13"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/JackDanger/danger/releases/download/v0.1.12/danger-0.1.12-aarch64-apple-darwin.tar.gz"
-      sha256 "3ae164c1288f69f72bb298118ab35bd97391a78934467bc13cdf9b3ebddbbd7e"
+      url "https://github.com/JackDanger/danger/releases/download/v0.1.13/danger-0.1.13-aarch64-apple-darwin.tar.gz"
+      sha256 "cb119b090954fb20f3534c151f769c175848cad6a0f0c274521f2e0d29b43af5"
     else
-      url "https://github.com/JackDanger/danger/releases/download/v0.1.12/danger-0.1.12-x86_64-apple-darwin.tar.gz"
-      sha256 "6b7816a598f441bc441265e8f1a157cafabdc2aeee9cecb64c7b2b173a487535"
+      url "https://github.com/JackDanger/danger/releases/download/v0.1.13/danger-0.1.13-x86_64-apple-darwin.tar.gz"
+      sha256 "e1454e7cca2000147b1446404fe8e609109d1ac3d224f0ea6b3278025dc87d38"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/JackDanger/danger/releases/download/v0.1.12/danger-0.1.12-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7b1ff4326e009262e0d65903a2856e3ce6ad219dc138488778f963d8b0787889"
+      url "https://github.com/JackDanger/danger/releases/download/v0.1.13/danger-0.1.13-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "53e4bc53d49d5b6a8989110cc3601fde3ebc65e8f60ab2278920f61d70a7fd35"
     else
-      url "https://github.com/JackDanger/danger/releases/download/v0.1.12/danger-0.1.12-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "562fd6454482e37ad6f72cf69f5313b199749535b68335fef1fe68056a1964d7"
+      url "https://github.com/JackDanger/danger/releases/download/v0.1.13/danger-0.1.13-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0da3a6d26bd2b57e9bf66ca6ef710e3560f84195831e09f10abcd7e756eae955"
     end
   end
 
