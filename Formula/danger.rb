@@ -1,7 +1,6 @@
 class Danger < Formula
   desc "Model-check concurrent programs and compile them to native code"
   homepage "https://github.com/JackDanger/danger"
-  version "0.1.17"
   license "Apache-2.0"
 
   on_macos do
@@ -24,12 +23,19 @@ class Danger < Formula
     end
   end
 
-  depends_on "rust"
-
   def install
     bin.install "bin/danger"
     lib.install "lib/danger"
     generate_completions_from_executable(bin/"danger", "completions")
+  end
+
+  def caveats
+    <<~EOS
+      Run `danger demo` immediately (no Rust toolchain required).
+
+      Custom `.dg` models and Rust builds use `cargo` and `rustc` from PATH
+      (such as rustup at https://rustup.rs, or `brew install rust`).
+    EOS
   end
 
   test do
@@ -41,5 +47,7 @@ class Danger < Formula
     assert_match "nothing_lost", shell_output("#{bin}/danger demo --source")
     assert_match "The atomic counter passed", shell_output("#{bin}/danger demo")
     assert_match "counter", shell_output("#{bin}/danger example")
+    doctor = Utils.popen_read(bin/"danger", "doctor", "--json")
+    assert_match '"name":"Runtime","status":"ok"', doctor
   end
 end
