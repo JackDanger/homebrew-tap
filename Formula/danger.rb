@@ -25,6 +25,7 @@ class Danger < Formula
 
   def install
     bin.install "bin/danger"
+    bin.install "bin/danger-go-check" if File.exist?("bin/danger-go-check")
     lib.install "lib/danger"
     generate_completions_from_executable(bin/"danger", "completions")
   end
