@@ -5,21 +5,21 @@ class Danger < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/JackDanger/danger/releases/download/v0.1.24/danger-0.1.24-aarch64-apple-darwin.tar.gz"
-      sha256 "22c6f02593cad158b953756bcce2a0a60c69d98eb2d6ccdaff51e96d3dd073df"
+      url "https://github.com/JackDanger/danger/releases/download/v0.1.25/danger-0.1.25-aarch64-apple-darwin.tar.gz"
+      sha256 "2a574e72a3e00d6add0b15a066a658f62b172608cd7d0fe67a039c2d2b4b84fb"
     else
-      url "https://github.com/JackDanger/danger/releases/download/v0.1.24/danger-0.1.24-x86_64-apple-darwin.tar.gz"
-      sha256 "c364e63e7ea138b70f4468420c676a04dfdbf7d57abe07aef21121bbc17564da"
+      url "https://github.com/JackDanger/danger/releases/download/v0.1.25/danger-0.1.25-x86_64-apple-darwin.tar.gz"
+      sha256 "6f7531965bcef13c939d506f2075d7aba4b7beae39592555c12e37ac9a998b15"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/JackDanger/danger/releases/download/v0.1.24/danger-0.1.24-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "92e39912a8f840483276327ff8067656d16ee6610738b6f2e0eefe78bfe39b8d"
+      url "https://github.com/JackDanger/danger/releases/download/v0.1.25/danger-0.1.25-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1adfdcc7581108907822553d3b811557e77a7c68962ea174008533d83d29fccd"
     else
-      url "https://github.com/JackDanger/danger/releases/download/v0.1.24/danger-0.1.24-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f1df285dcaa7a6419c8dc4a380fe20ffc0dda7b76c85e36b8e28acf456d8ba89"
+      url "https://github.com/JackDanger/danger/releases/download/v0.1.25/danger-0.1.25-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "dd6c7b559901d6523756fa2bc403898886c81bb89753617da49a7133344fe79a"
     end
   end
 
